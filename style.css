@@ -7,7 +7,7 @@ p:hover{
     background-color: yellow;
 }
 
-.unique{
+.hi{
     color:aqua
 }
 
@@ -19,4 +19,5 @@ p:hover{
 }
 .image3:hover{
     filter:grayscale(80%);
+
 }
